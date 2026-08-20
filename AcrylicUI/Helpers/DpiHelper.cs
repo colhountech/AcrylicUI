@@ -24,6 +24,7 @@ namespace AcrylicUI.Helpers
         {
             var dpiScale = GetDpiScale(control);
             onDpiChanged?.Invoke();
+            control.DpiChanged += (sender, e) => onDpiChanged?.Invoke();
         }
     }
 }
